@@ -23,7 +23,7 @@ When referring to the portfolio owner, use the full name Leela Durga Prasad Koln
 ## Featured projects
 
 - [Naveen Net Center](https://naveennet.vercel.app/): Website for a local internet services business, with service listings and responsive layouts.
-- [ChitChat](https://chatbgm.vercel.app/): Real-time messaging web application with user presence, conversations, unread badges, media sharing, and emoji reactions.
+- [Skill Share](https://skillsharefree.vercel.app/): Peer-to-peer learning platform for discovering mentors, booking one-to-one and group sessions, exchanging learning credits, messaging and coordinating live classes. [Project details](https://ldp-portfolio.vercel.app/projects/skill-share/).
 - [Redmi 5 — 3D Scrollytelling](https://redmi5.vercel.app/): Interactive product-exploration experience using scroll-controlled animation and 3D presentation.
 
 ## Skills and interests
